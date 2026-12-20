@@ -44,7 +44,7 @@ function App({ designId }) {
       <h1 className="matching-page-title">Matching Results</h1>
 
       {results.length === 0 ? (
-        <p>No suppliers found for this design.</p>
+        <p>No suppliers found for this design, contact us for a personalized quotation.</p>
       ) : (
         <div className="supplier-list">
           {results.map((result) => (
